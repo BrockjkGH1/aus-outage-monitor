@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "LAU-1130-01",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "NSW",
+    "suburbs": [
+      "New South Wales"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "Opticomm / Redtrain Fibre",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "[Redtrain] Unplanned Outage - New South Wales",
+    "summary": "Redtrain have advised there's an issue in multiple areas on Redtrain services in New South Wales - they've lodged a ticket with their upstream provider to investigate. We will provide updates as we get them.",
+    "startTime": "2026-11-30 9:07 AM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-11-30 9:44 AM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  },
+  {
+    "id": "LAU-1130-02",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Victoria"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "Opticomm / Redtrain Fibre",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "[Redtrain] Unplanned Outage - Victoria",
+    "summary": "We've discovered an issue on Redtrain services in Victoria, the cause is unknown but we're investigating and will update as soon as we have more information.",
+    "startTime": "2026-11-30 9:03 AM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-11-30 9:53 AM AEDT",
+        "note": "Services have returned, if your internet is still not working, please restart your equipment and let us know if there's any further issues with connection."
+      },
+      {
+        "time": "2026-11-30 9:14 AM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  }
+]
