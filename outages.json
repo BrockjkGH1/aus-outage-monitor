@@ -19,6 +19,10 @@
     "affectedPremises": 0,
     "updates": [
       {
+        "time": "2026-12-02 10:03 AM AEDT",
+        "note": "Redtrain have identified a fibre fault with their backhaul provider, and a fault has been lodged for the outage."
+      },
+      {
         "time": "2026-12-01 5:24 PM AEDT",
         "note": "Outage detected."
       }
