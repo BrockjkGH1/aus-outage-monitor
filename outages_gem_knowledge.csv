@@ -1,2 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-LAU-1201-01,Opticomm,Planned Maintenance,NSW,"Homebush West, NSW 2140",2140,Opticomm / Redtrain Fibre,Launtel NOC Status Board,2026-12-01 4:29 PM AEDT,To Be Confirmed,0,"[Redtrain] Unplanned Outage - Homebush West, NSW 2140"
