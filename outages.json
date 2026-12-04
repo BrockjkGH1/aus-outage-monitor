@@ -1,6 +1,6 @@
 [
   {
-    "id": "LAU-1204-01",
+    "id": "LAU-1205-01",
     "carrier": "NBN",
     "status": "Planned Maintenance",
     "state": "SA",
@@ -14,12 +14,12 @@
     "poiOrExchange": "Launtel NOC Status Board",
     "cause": "Emergency Planned Maintenance - South Australia",
     "summary": "End Date: 3:30am, Wednesday December 9th",
-    "startTime": "11:49 PM AWST",
+    "startTime": "12:45 AM AWST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "11:49 PM AWST",
+        "time": "12:45 AM AWST",
         "note": "Synchronized from Launtel Outages & Announcements."
       }
     ]
