@@ -14,12 +14,12 @@
     "poiOrExchange": "Launtel NOC Status Board",
     "cause": "Emergency Planned Maintenance - South Australia",
     "summary": "End Date: 3:30am, Wednesday December 9th",
-    "startTime": "6:32 AM AWST",
+    "startTime": "7:29 AM AWST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "6:32 AM AWST",
+        "time": "7:29 AM AWST",
         "note": "Synchronized from Launtel Outages & Announcements."
       }
     ]
