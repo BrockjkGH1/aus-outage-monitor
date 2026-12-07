@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "LAU-1208-01",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "SA",
+    "suburbs": [
+      "South Australia"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "Emergency Planned Maintenance - South Australia",
+    "summary": "End Date: 3:30am, Wednesday December 9th",
+    "startTime": "1:50 AM AWST",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "1:50 AM AWST",
+        "note": "Synchronized from Launtel Outages & Announcements."
+      }
+    ]
+  }
+]
