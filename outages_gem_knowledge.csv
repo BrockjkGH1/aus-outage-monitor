@@ -1,6 +1,2 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-ABB-1208-05,NBN,Planned Maintenance,SA,Port Augusta,POI/CVC,NBN CVC / POI,NBN CVC: Port Augusta,2026-12-14 8:30 AM ACDT,2026-12-14 1:30 PM ACDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
-ABB-1208-06,NBN,Planned Maintenance,SA,Lonsdale,POI/CVC,NBN CVC / POI,NBN CVC: Lonsdale,2026-12-14 8:30 AM ACDT,2026-12-14 1:30 PM ACDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
-ABB-1208-04,NBN,Planned Maintenance,VIC,Dandenong; Exhibition; Geelong; Horsham; Keysborough,POI/CVC,NBN CVC / POI,"NBN CVC: Dandenong, NBN CVC: Exhibition, NBN CVC: Geelong, NBN CVC: Horsham",2026-12-10 11:00 AM AEDT,2026-12-10 1:00 PM AEDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
-ABB-1208-03,NBN,Planned Maintenance,VIC,Bendigo; Cranbourne; Footscray; Geelong; Hobart; Horsham,POI/CVC,NBN CVC / POI,"NBN CVC: Bendigo, NBN CVC: Cranbourne, NBN CVC: Footscray, NBN CVC: Geelong",2026-12-10 9:00 AM AEDT,2026-12-10 11:00 AM AEDT,0,"Upcoming Network Maintenance (NBN, NNIs) — Aussie Broadband Network Schedule."
-LAU-1208-01,NBN,Planned Maintenance,SA,South Australia,RSP-FEED,NBN Multi-Tech,Launtel NOC Status Board,11:48 AM AWST,To Be Confirmed,0,Emergency Planned Maintenance - South Australia
+LAU-1208-01,NBN,Planned Maintenance,SA,South Australia,RSP-FEED,NBN Multi-Tech,Launtel NOC Status Board,12:52 PM AWST,To Be Confirmed,0,Emergency Planned Maintenance - South Australia
