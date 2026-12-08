@@ -1,26 +1,110 @@
 [
   {
-    "id": "LAU-1208-01",
+    "id": "ABB-1208-04",
     "carrier": "NBN",
     "status": "Planned Maintenance",
     "state": "SA",
     "suburbs": [
-      "South Australia"
+      "Port Augusta"
     ],
     "postcodes": [
-      "RSP-FEED"
+      "POI/CVC"
     ],
-    "technology": "NBN Multi-Tech",
-    "poiOrExchange": "Launtel NOC Status Board",
-    "cause": "Emergency Planned Maintenance - South Australia",
-    "summary": "End Date: 3:30am, Wednesday December 9th",
-    "startTime": "10:03 PM AWST",
-    "etr": "To Be Confirmed",
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "NBN CVC: Port Augusta",
+    "cause": "Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.",
+    "summary": "Upcoming NBN planned maintenance affecting Port Augusta (SA).",
+    "startTime": "2026-12-14 8:30 AM ACDT",
+    "etr": "2026-12-14 1:30 PM ACDT",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "10:03 PM AWST",
-        "note": "Synchronized from Launtel Outages & Announcements."
+        "time": "11:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ABB-1208-05",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "SA",
+    "suburbs": [
+      "Lonsdale"
+    ],
+    "postcodes": [
+      "POI/CVC"
+    ],
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "NBN CVC: Lonsdale",
+    "cause": "Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.",
+    "summary": "Upcoming NBN planned maintenance affecting Lonsdale (SA).",
+    "startTime": "2026-12-14 8:30 AM ACDT",
+    "etr": "2026-12-14 1:30 PM ACDT",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "11:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ABB-1208-03",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Dandenong",
+      "Exhibition",
+      "Geelong",
+      "Horsham",
+      "Keysborough"
+    ],
+    "postcodes": [
+      "POI/CVC"
+    ],
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "NBN CVC: Dandenong, NBN CVC: Exhibition, NBN CVC: Geelong, NBN CVC: Horsham",
+    "cause": "Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.",
+    "summary": "Upcoming NBN planned maintenance affecting Dandenong, Exhibition, Geelong, Horsham, Keysborough (VIC).",
+    "startTime": "2026-12-10 11:00 AM AEDT",
+    "etr": "2026-12-10 1:00 PM AEDT",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "11:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ABB-1208-02",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Bendigo",
+      "Cranbourne",
+      "Footscray",
+      "Geelong",
+      "Hobart",
+      "Horsham"
+    ],
+    "postcodes": [
+      "POI/CVC"
+    ],
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "NBN CVC: Bendigo, NBN CVC: Cranbourne, NBN CVC: Footscray, NBN CVC: Geelong",
+    "cause": "Upcoming Network Maintenance (NBN, NNIs) — Aussie Broadband Network Schedule.",
+    "summary": "Upcoming NBN planned maintenance affecting Bendigo, Cranbourne, Footscray, Geelong, Hobart (VIC).",
+    "startTime": "2026-12-10 9:00 AM AEDT",
+    "etr": "2026-12-10 11:00 AM AEDT",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "11:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
   }
