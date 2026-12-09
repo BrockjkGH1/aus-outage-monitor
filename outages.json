@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "LAU-1210-01",
+    "carrier": "NBN",
+    "status": "Unplanned Outage",
+    "state": "NSW",
+    "suburbs": [
+      "POI 2ALB down"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "POI 2ALB down",
+    "summary": "Services on POI 2ALB are currently unavailable. We are investigating.",
+    "startTime": "2026-12-10 7:39 AM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-12-10 8:12 AM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  }
+]
