@@ -1,6 +1,6 @@
 [
   {
-    "id": "LAU-1210-01",
+    "id": "LAU-1211-01",
     "carrier": "Opticomm",
     "status": "Planned Maintenance",
     "state": "NSW",
@@ -14,12 +14,12 @@
     "poiOrExchange": "Launtel NOC Status Board",
     "cause": "[Redtrain] Planned Outage | BTLA-Schofields, NSW 2762",
     "summary": "End Date: 9:00am, Friday December 11th",
-    "startTime": "10:46 PM AWST",
+    "startTime": "12:26 AM AWST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "10:46 PM AWST",
+        "time": "12:26 AM AWST",
         "note": "Synchronized from Launtel Outages & Announcements."
       }
     ]
