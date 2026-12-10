@@ -14,12 +14,12 @@
     "poiOrExchange": "Launtel NOC Status Board",
     "cause": "[Redtrain] Planned Outage | BTLA-Schofields, NSW 2762",
     "summary": "End Date: 9:00am, Friday December 11th",
-    "startTime": "2:17 AM AWST",
+    "startTime": "4:15 AM AWST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "2:17 AM AWST",
+        "time": "4:15 AM AWST",
         "note": "Synchronized from Launtel Outages & Announcements."
       }
     ]
