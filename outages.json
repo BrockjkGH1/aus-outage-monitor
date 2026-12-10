@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "LAU-1210-01",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "NSW",
+    "suburbs": [
+      "Schofields, NSW 2762"
+    ],
+    "postcodes": [
+      "2762"
+    ],
+    "technology": "Opticomm / Redtrain Fibre",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "[Redtrain] Planned Outage | BTLA-Schofields, NSW 2762",
+    "summary": "End Date: 9:00am, Friday December 11th",
+    "startTime": "2:35 PM AWST",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2:35 PM AWST",
+        "note": "Synchronized from Launtel Outages & Announcements."
+      }
+    ]
+  }
+]
