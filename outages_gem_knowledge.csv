@@ -1,1 +1,4 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
+ABB-1212-03,NBN,Planned Maintenance,VIC,Geelong; Hobart; Kings Park; Ringwood; Traralgon,POI/CVC,NBN CVC / POI,"NBN CVC: Geelong, NBN CVC: Hobart, NBN CVC: Kings Park, NBN CVC: Ringwood",2026-12-15 9:00 AM AEDT,2026-12-15 1:00 PM AEDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
+ABB-1212-01,NBN,Planned Maintenance,SA,Port Augusta,POI/CVC,NBN CVC / POI,NBN CVC: Port Augusta,2026-12-14 8:30 AM ACDT,2026-12-14 1:30 PM ACDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
+ABB-1212-02,NBN,Planned Maintenance,SA,Lonsdale,POI/CVC,NBN CVC / POI,NBN CVC: Lonsdale,2026-12-14 8:30 AM ACDT,2026-12-14 1:30 PM ACDT,0,Upcoming Network Maintenance (NBN) — Aussie Broadband Network Schedule.
