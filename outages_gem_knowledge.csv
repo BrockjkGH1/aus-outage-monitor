@@ -1,2 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-LAU-1214-01,Opticomm,Planned Maintenance,VIC,"Pakenham, Warragul, Dandenong",3810; 3820; 3175,Opticomm / Redtrain Fibre,Launtel NOC Status Board,2026-12-14 2:09 AM AEDT,To Be Confirmed,0,"[Redtrain] Unplanned outage - Pakenham, Warragul, Dandenong"
