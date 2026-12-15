@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "LAU-1216-01",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "NSW",
+    "suburbs": [
+      "Schofields, NSW 2762"
+    ],
+    "postcodes": [
+      "2762"
+    ],
+    "technology": "Opticomm / Redtrain Fibre",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "[Redtrain] Planned Maintenance | BTLA-Schofields, NSW 2762",
+    "summary": "Redtrain will be performing a short maintenance reboot on one of their GPON network OLT to resolve intermittent connection issues. Expected duration is approximately 2 hours (with possible interruptions).",
+    "startTime": "4:06 AM AWST",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-12-16 5:50 AM AEDT",
+        "note": "Work has started."
+      }
+    ]
+  }
+]
