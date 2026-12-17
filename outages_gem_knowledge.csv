@@ -1,3 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-ABB-1217-01-NBN,NBN,Planned Maintenance,QLD,Metro / Regional POI,4868,NBN CVC / POI,Mobile Phones,2026-12-15 12:27 PM AEST,To Be Confirmed,0,In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.
-ABB-1217-01-OPT,Opticomm,Planned Maintenance,QLD,Metro / Regional POI,4868,Opticomm Fibre,Mobile Phones,2026-12-15 12:27 PM AEST,To Be Confirmed,0,In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.
