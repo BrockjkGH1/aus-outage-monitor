@@ -1,5 +1,55 @@
 [
   {
+    "id": "ABB-1220-01-NBN",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "QLD",
+    "suburbs": [
+      "Metro / Regional POI"
+    ],
+    "postcodes": [
+      "4874"
+    ],
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "NBN",
+    "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
+    "summary": "In-Progress NBN planned maintenance affecting Metro / Regional POI (QLD).",
+    "startTime": "2026-12-18 1:00 PM AEST",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "1:15 AM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ABB-1220-01-OPT",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "QLD",
+    "suburbs": [
+      "Metro / Regional POI"
+    ],
+    "postcodes": [
+      "4874"
+    ],
+    "technology": "Opticomm Fibre",
+    "poiOrExchange": "NBN",
+    "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
+    "summary": "In-Progress Opticomm planned maintenance affecting Metro / Regional POI (QLD).",
+    "startTime": "2026-12-18 1:00 PM AEST",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "1:15 AM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
     "id": "ACM000000000163",
     "carrier": "NBN",
     "status": "Resolved",
@@ -22,7 +72,7 @@
     "affectedPremises": 748,
     "updates": [
       {
-        "time": "12:18 AM AWST",
+        "time": "1:15 AM AWST",
         "note": "Synchronized from official NBN ACMA Outage Register."
       }
     ]
