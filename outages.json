@@ -19,7 +19,7 @@
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "9:28 PM AWST",
+        "time": "10:15 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
@@ -44,8 +44,36 @@
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "9:28 PM AWST",
+        "time": "10:15 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ACM000000000163",
+    "carrier": "NBN",
+    "status": "Resolved",
+    "state": "QLD",
+    "suburbs": [
+      "Mission River",
+      "Nanum",
+      "Rocky Point",
+      "Trunding"
+    ],
+    "postcodes": [
+      "4874"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Affecting multiple technologies in the Peninsula region of Queensland",
+    "cause": "Other",
+    "summary": "NBN resolved affecting Mission River, Nanum, Rocky Point, Trunding (QLD).",
+    "startTime": "2026-12-19 6:00 AM AEST",
+    "etr": "Restored 2026-12-19 7:03 PM AEST",
+    "affectedPremises": 748,
+    "updates": [
+      {
+        "time": "10:15 PM AWST",
+        "note": "Synchronized from official NBN ACMA Outage Register."
       }
     ]
   }
