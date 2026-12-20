@@ -1,2 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-ACM000000000163,NBN,Resolved,QLD,Mission River; Nanum; Rocky Point; Trunding,4874,NBN Multi-Tech,Affecting multiple technologies in the Peninsula region of Queensland,2026-12-19 6:00 AM AEST,Restored 2026-12-19 7:03 PM AEST,748,Other
