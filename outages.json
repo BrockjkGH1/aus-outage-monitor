@@ -14,12 +14,12 @@
     "poiOrExchange": "NBN",
     "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
     "summary": "In-Progress NBN planned maintenance affecting Metro / Regional POI (QLD).",
-    "startTime": "2026-12-18 1:00 PM AEST",
+    "startTime": "2026-12-18 2:00 PM AEST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "2:49 PM AWST",
+        "time": "4:11 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
@@ -39,12 +39,12 @@
     "poiOrExchange": "NBN",
     "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
     "summary": "In-Progress Opticomm planned maintenance affecting Metro / Regional POI (QLD).",
-    "startTime": "2026-12-18 1:00 PM AEST",
+    "startTime": "2026-12-18 2:00 PM AEST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "2:49 PM AWST",
+        "time": "4:11 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
