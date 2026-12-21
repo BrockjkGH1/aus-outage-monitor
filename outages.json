@@ -14,12 +14,12 @@
     "poiOrExchange": "NBN",
     "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
     "summary": "In-Progress NBN planned maintenance affecting Metro / Regional POI (QLD).",
-    "startTime": "2026-12-18 2:00 PM AEST",
+    "startTime": "2026-12-18 11:00 AM AEST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "4:11 PM AWST",
+        "time": "5:42 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
@@ -39,13 +39,61 @@
     "poiOrExchange": "NBN",
     "cause": "In-Progress Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.",
     "summary": "In-Progress Opticomm planned maintenance affecting Metro / Regional POI (QLD).",
-    "startTime": "2026-12-18 2:00 PM AEST",
+    "startTime": "2026-12-18 11:00 AM AEST",
     "etr": "To Be Confirmed",
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "4:11 PM AWST",
+        "time": "5:42 PM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ACM000000000159",
+    "carrier": "NBN",
+    "status": "Resolved",
+    "state": "SA",
+    "suburbs": [
+      "Agery",
+      "Boors Plain",
+      "Cross Roads",
+      "East Moonta",
+      "Hamley",
+      "Jerusalem",
+      "Kadina",
+      "Kooroona",
+      "Moonta",
+      "Moonta Bay",
+      "Moonta Mines",
+      "Nalyappa",
+      "North Beach",
+      "North Moonta",
+      "North Yelta",
+      "Paramatta",
+      "Port Hughes",
+      "Wallaroo",
+      "Warburto",
+      "Weetulta",
+      "Yelta"
+    ],
+    "postcodes": [
+      "5554",
+      "5556",
+      "5558",
+      "5573"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Affecting multiple technologies in the Yorke Peninsula region of South Australia",
+    "cause": "Power interruption",
+    "summary": "NBN resolved affecting Agery, Boors Plain, Cross Roads, East Moonta (SA).",
+    "startTime": "2026-12-17 12:25 AM ACDT",
+    "etr": "Restored 2026-12-21 12:00 AM ACDT",
+    "affectedPremises": 1030,
+    "updates": [
+      {
+        "time": "5:42 PM AWST",
+        "note": "Synchronized from official NBN ACMA Outage Register."
       }
     ]
   }
