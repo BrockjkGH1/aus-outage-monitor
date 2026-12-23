@@ -1,2 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-ACM000000000166,NBN,Resolved,SA,Cowell,5602,NBN Multi-Tech,"affecting Fixed Wireless in the Eastern Eyre Peninsula region, SA",2026-12-22 12:53 PM ACDT,Restored 2026-12-22 5:01 PM ACDT,245,Power interruption
