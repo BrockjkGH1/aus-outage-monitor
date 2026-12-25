@@ -1,6 +1,6 @@
 [
   {
-    "id": "ABB-1225-02-NBN",
+    "id": "ABB-1226-02-NBN",
     "carrier": "NBN",
     "status": "Planned Maintenance",
     "state": "NAT",
@@ -19,13 +19,13 @@
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "11:17 PM AWST",
+        "time": "4:57 AM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
   },
   {
-    "id": "ABB-1225-02-OPT",
+    "id": "ABB-1226-02-OPT",
     "carrier": "Opticomm",
     "status": "Planned Maintenance",
     "state": "NAT",
@@ -44,7 +44,7 @@
     "affectedPremises": 0,
     "updates": [
       {
-        "time": "11:17 PM AWST",
+        "time": "4:57 AM AWST",
         "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
       }
     ]
