@@ -1,1 +1,3 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
+ABB-1226-02-NBN,NBN,Planned Maintenance,NSW,Metro / Regional POI,2250,NBN CVC / POI,Mobile Phones,2026-12-26 12:11 AM AEDT,To Be Confirmed,0,In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.
+ABB-1226-02-OPT,Opticomm,Planned Maintenance,NSW,Metro / Regional POI,2250,Opticomm Fibre,Mobile Phones,2026-12-26 12:11 AM AEDT,To Be Confirmed,0,In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.

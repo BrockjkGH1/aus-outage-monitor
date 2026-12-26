@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "ABB-1226-02-NBN",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "NSW",
+    "suburbs": [
+      "Metro / Regional POI"
+    ],
+    "postcodes": [
+      "2250"
+    ],
+    "technology": "NBN CVC / POI",
+    "poiOrExchange": "Mobile Phones",
+    "cause": "In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.",
+    "summary": "In-Progress NBN planned maintenance affecting Metro / Regional POI (NSW).",
+    "startTime": "2026-12-26 12:11 AM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  },
+  {
+    "id": "ABB-1226-02-OPT",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "NSW",
+    "suburbs": [
+      "Metro / Regional POI"
+    ],
+    "postcodes": [
+      "2250"
+    ],
+    "technology": "Opticomm Fibre",
+    "poiOrExchange": "Mobile Phones",
+    "cause": "In-Progress Unscheduled Outage (Mobile Phones) — Aussie Broadband Network Schedule.",
+    "summary": "In-Progress Opticomm planned maintenance affecting Metro / Regional POI (NSW).",
+    "startTime": "2026-12-26 12:11 AM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2:49 PM AWST",
+        "note": "Synchronized from Aussie Broadband Live & Upcoming Status Feed."
+      }
+    ]
+  }
+]
