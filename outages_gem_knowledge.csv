@@ -1,3 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-ABB-1226-02-NBN,NBN,Planned Maintenance,NAT,Metro / Regional POI,POI/CVC,NBN CVC / POI,Aussie Broadband CVC,To Be Confirmed,To Be Confirmed,0,Unscheduled Outage (NBN) — Aussie Broadband Network Schedule.
-ABB-1226-02-OPT,Opticomm,Planned Maintenance,NAT,Metro / Regional POI,POI/CVC,Opticomm Fibre,Aussie Broadband CVC,To Be Confirmed,To Be Confirmed,0,Unscheduled Outage (Opticomm) — Aussie Broadband Network Schedule.
