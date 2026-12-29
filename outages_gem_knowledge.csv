@@ -1,4 +1,1 @@
 id,carrier,status,state,suburbs,postcodes,technology,poiOrExchange,startTime,etr,affectedPremises,cause
-LAU-1230-01,NBN,Planned Maintenance,VIC,Geelong POI (3GEE),RSP-FEED,NBN Multi-Tech,Launtel NOC Status Board,2026-12-29 6:17 PM AEDT,To Be Confirmed,0,Unplanned Outage - Geelong POI (3GEE)
-LAU-1230-02,NBN,Planned Maintenance,VIC,Traralgon POI (3TAG),RSP-FEED,NBN Multi-Tech,Launtel NOC Status Board,2026-12-29 5:37 PM AEDT,To Be Confirmed,0,Unplanned Outage - Traralgon POI (3TAG)
-LAU-1230-03,Opticomm,Planned Maintenance,VIC,"Redtrain HAIG-Heidelberg Heights, VIC 3081 | Unplanned Outag",3081,Opticomm / Redtrain Fibre,Launtel NOC Status Board,2026-12-29 4:15 PM AEDT,To Be Confirmed,0,"Redtrain HAIG-Heidelberg Heights, VIC 3081 | Unplanned Outage"
