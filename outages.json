@@ -1,1 +1,85 @@
-[]
+[
+  {
+    "id": "LAU-1229-01",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Geelong POI (3GEE)"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "Unplanned Outage - Geelong POI (3GEE)",
+    "summary": "Services on the 3GEE POI may be impacted by ongoing power outages in the area.",
+    "startTime": "2026-12-29 6:17 PM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-12-29 6:26 PM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  },
+  {
+    "id": "LAU-1229-02",
+    "carrier": "NBN",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Traralgon POI (3TAG)"
+    ],
+    "postcodes": [
+      "RSP-FEED"
+    ],
+    "technology": "NBN Multi-Tech",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "Unplanned Outage - Traralgon POI (3TAG)",
+    "summary": "Services on the 3TAG POI may be impacted by ongoing power outages in the area.",
+    "startTime": "2026-12-29 5:37 PM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-12-29 6:00 PM AEDT",
+        "note": "Times updated: Tue 29 Dec 17:37 AEDT – TBA."
+      },
+      {
+        "time": "2026-12-29 5:57 PM AEDT",
+        "note": "Some customers services on the Traralgon / 3TAG POI may be affected by ongoing power outages in the area, we will provide further updates as they come through."
+      },
+      {
+        "time": "2026-12-29 5:54 PM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  },
+  {
+    "id": "LAU-1229-03",
+    "carrier": "Opticomm",
+    "status": "Planned Maintenance",
+    "state": "VIC",
+    "suburbs": [
+      "Redtrain HAIG-Heidelberg Heights, VIC 3081 | Unplanned Outag"
+    ],
+    "postcodes": [
+      "3081"
+    ],
+    "technology": "Opticomm / Redtrain Fibre",
+    "poiOrExchange": "Launtel NOC Status Board",
+    "cause": "Redtrain HAIG-Heidelberg Heights, VIC 3081 | Unplanned Outage",
+    "summary": "Updates from Redtrain directly available through https://redtrain.statuspal.io/incidents/419067",
+    "startTime": "2026-12-29 4:15 PM AEDT",
+    "etr": "To Be Confirmed",
+    "affectedPremises": 0,
+    "updates": [
+      {
+        "time": "2026-12-29 4:46 PM AEDT",
+        "note": "Outage detected."
+      }
+    ]
+  }
+]
